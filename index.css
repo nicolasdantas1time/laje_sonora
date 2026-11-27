@@ -33,7 +33,8 @@ h1, h2, h3 {
     line-height: 0.95;
 }
 .conteudo {
-    width: 1200px;
+    max-width: 1200px;
+    width: 100%;
     margin-inline: auto;
     padding-inline: 32px;
 }
@@ -112,15 +113,15 @@ h1, h2, h3 {
     background-color: var(--caixa-dagua);
 }
 .secao{
-    margin-top: 96px;
+    margin-top: 64px;
 }
 .titulo-secao{
-    font-size: 64px;
-    margin-bottom: 32px;
+    font-size: 48px;
+    margin-bottom: 20px;
 }
 .cards{
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 24px;
 }
 .card{
@@ -158,4 +159,44 @@ h1, h2, h3 {
     font-weight: 600;
     font-size: 15px;
     justify-content: space-between;
+}
+.passos{
+    display: flex;
+    gap: 24px;
+}
+.passo{
+    border-top: 6px solid var(--tinta);
+    padding-top: 20px;
+    flex: 1;
+}
+.passo-numero{
+    font-family: var(--fonte-cartaz);
+    font-size: 64px;
+    font-weight: 900;
+    line-height: 1;
+    color: var(--caixa-dagua);
+}
+.passo h3{
+    font-size: 32px;
+    margin-block: 8px 12px;
+}
+.rodape{
+    margin-top: 120px;
+    background-color: var(--tinta);
+    color: var(--concreto);
+    padding-top: 56px;
+    padding-bottom: 56px;
+}
+.rodape-colunas{
+    display: flex;
+    gap: 40px;
+}
+.rodape-coluna{
+    flex: 1;
+}
+.rodape h4{
+    font-family: var(--fonte-cartaz);
+    font-size: 28px;
+    color: var(--fita);
+    margin-bottom: 12px;
 }
